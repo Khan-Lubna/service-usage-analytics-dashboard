@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Production build
+build/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing and coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Deployment
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
